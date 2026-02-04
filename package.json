@@ -1,0 +1,12 @@
+{
+  "name": "depot-sme-agadir",
+  "version": "1.0.0",
+  "description": "Secure Worker Management System",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve"
+  },
+  "dependencies": {
+    "serve": "^14.0.0"
+  }
+}

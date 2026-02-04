@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DEPOT SME AGADIR</title>
+    
+    <!-- STRICT RELATIVE PATHS (No leading slash) -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              agency: {
+                950: '#020617', 900: '#0a0a0a', 800: '#111827', 700: '#1f2937',
+                accent: '#00f0ff', secondary: '#0aff0a', danger: '#ff003c', warning: '#facc15',
+              }
+            },
+            fontFamily: {
+              mono: ['"JetBrains Mono"', 'monospace'],
+              tech: ['"Share Tech Mono"', 'monospace'],
+            },
+            backgroundImage: {
+              'grid-pattern': "linear-gradient(to right, #1f2937 1px, transparent 1px), linear-gradient(to bottom, #1f2937 1px, transparent 1px)",
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Dependencies -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://apis.google.com/js/api.js"></script>
+  </head>
+  <body class="bg-agency-950 text-gray-300 font-mono antialiased overflow-x-hidden selection:bg-agency-accent selection:text-black" style="display: block !important;">
+    <div class="scanline"></div>
+    
+    <!-- Root Element for React -->
+    <div id="root">
+        <div style="height: 100vh; display: flex; align-items: center; justify-content: center; color: #00f0ff; font-family: monospace; flex-direction: column;">
+            <div style="font-size: 24px; font-weight: bold; margin-bottom: 20px;">INITIALIZING SECURITY PROTOCOLS...</div>
+            <div style="width: 200px; height: 2px; background: #111827;">
+                <div style="width: 50%; height: 100%; background: #00f0ff; animation: load 2s infinite;"></div>
+            </div>
+            <style>@keyframes load { 0% { width: 0; } 50% { width: 100%; } 100% { width: 0; } }</style>
+        </div>
+    </div>
+    
+    <!-- Main Engine - STRICT RELATIVE PATH -->
+    <script type="text/babel" data-type="module" src="script.js"></script>
+  </body>
+</html>
